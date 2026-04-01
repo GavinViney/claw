@@ -1,0 +1,7 @@
+textual>=0.40.0
+pyte>=0.8.0
+pywinpty>=2.4.0
+customtkinter>=5.2.0
+numpy>=1.24.0
+pillow>=10.0.0
+rich>=13.0.0
